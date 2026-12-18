@@ -208,13 +208,15 @@ python QueryMatching/run_sweep.py --benchmark math_full --parallel 4 \
 ---
 
 ## 📄 Citation
-If you find our paper/code helpful, please kindly consider citing this work with the following reference:
+If you use FlowBank, please cite the [NeurIPS 2026 paper](https://neurips.cc/virtual/2026/poster/153098).
+
 ```bibtex
-@article{yuan2026flowbank,
-  title={FlowBank: Query-Adaptive Agentic Workflows Optimization through Precompute-and-Reuse},
+@inproceedings{yuan2026flowbank,
+  title={{FlowBank}: Query-Adaptive Agentic Workflows Optimization through Precompute-and-Reuse},
   author={Yuan, Lingzhi and Deng, Chenghao and Yu, Fangxu and Chakraborty, Souradip and Rostami, Mohammad and Huang, Furong},
-  journal={arXiv preprint arXiv:2606.11290},
-  year={2026}
+  booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
+  year={2026},
+  url={https://openreview.net/forum?id=Nx2TulAMl6}
 }
 ```
 
